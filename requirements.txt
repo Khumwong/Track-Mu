@@ -1,0 +1,7 @@
+opencv-python
+easyocr
+numpy
+pandas
+matplotlib
+pillow
+ttkbootstrap

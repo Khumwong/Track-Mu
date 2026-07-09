@@ -1,0 +1,19 @@
+# Site-specific secrets/defaults
+.env
+
+# Per-session data: ROI coordinates + segments generated for a specific video
+config/
+
+# Tracked CSV output
+outputs/
+
+# Python
+__pycache__/
+*.pyc
+
+# Local Claude Code settings
+.claude/
+
+# Editors / OS
+.DS_Store
+.claude
